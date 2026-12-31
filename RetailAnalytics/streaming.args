@@ -1,0 +1,10 @@
+-files
+mapper.py,reducer.py
+-input
+/retail/input
+-output
+/retail/output-20261227-215641
+-mapper
+python mapper.py
+-reducer
+python reducer.py

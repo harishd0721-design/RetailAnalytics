@@ -1,0 +1,33 @@
+﻿RETAIL ANALYTICS - BUSINESS DECISIONS
+====================================
+
+KEY PERFORMANCE INDICATORS
+
+Total Revenue: 2,49,77,08,920
+Total Transactions: 100000
+Total Stores: 200
+Average Transaction Value: 24,977.09
+
+STORE PERFORMANCE
+
+Highest Revenue Store: S155
+Revenue: 16111050
+
+Lowest Revenue Store: S106
+Revenue: 9444410
+
+BUSINESS DECISIONS
+
+1. Study the successful strategies of S155.
+2. Investigate low sales performance at S106.
+3. Optimize inventory based on product demand.
+4. Improve promotional strategies for low-performing stores.
+5. Monitor daily and regional sales trends.
+6. Use historical sales data for demand forecasting.
+7. Reduce excess inventory and operational costs.
+
+CONCLUSION
+
+Hadoop MapReduce efficiently processed 100,000 retail
+transactions and generated actionable business insights
+to support data-driven decision-making.
